@@ -1,0 +1,6 @@
+.makefun-kit/
+transcripts.tar.gz
+*.bundle
+output/
+out/
+SUBMISSION_NOTES.md
